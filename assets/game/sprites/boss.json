@@ -1,0 +1,35 @@
+{
+ "cell": [
+  173,
+  176
+ ],
+ "anchor": [
+  85,
+  174
+ ],
+ "cols": 8,
+ "frames": {
+  "idle": 0,
+  "punch_windup": 1,
+  "punch": 2,
+  "slam_windup": 3,
+  "slam": 4,
+  "charge": 5,
+  "walk1": 6,
+  "walk2": 7,
+  "walk3": 8,
+  "walk4": 9,
+  "walk5": 10,
+  "walk6": 11,
+  "walk7": 12,
+  "walk8": 13,
+  "hurt": 14,
+  "down": 15,
+  "getup": 16,
+  "roar": 17,
+  "dizzy": 18,
+  "grab": 19,
+  "swipe": 20,
+  "defeated": 21
+ }
+}

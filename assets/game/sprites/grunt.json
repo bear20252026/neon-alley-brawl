@@ -1,0 +1,26 @@
+{
+ "cell": [
+  103,
+  104
+ ],
+ "anchor": [
+  51,
+  102
+ ],
+ "cols": 8,
+ "frames": {
+  "idle": 0,
+  "windup": 1,
+  "punch": 2,
+  "hurt": 3,
+  "down": 4,
+  "walk1": 5,
+  "walk2": 6,
+  "walk3": 7,
+  "walk4": 8,
+  "walk5": 9,
+  "walk6": 10,
+  "walk7": 11,
+  "walk8": 12
+ }
+}

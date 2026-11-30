@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "checks": [
+    {"kind": "scene", "path": "res://selftest/combat_check.tscn", "expect": "NEON_COMBAT_OK"},
+    {"kind": "scene", "path": "res://selftest/data_check.tscn", "expect": "NEON_DATA_OK"}
+  ]
+}

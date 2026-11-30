@@ -1,0 +1,1714 @@
+{
+  "assets": {
+    "assets/game/audio/music/boss.ogg": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:e4783be7b39a2fa408f29d4943e3b3db48dccf4ccf94846f9cc1d01781cddb78",
+      "shipped": true,
+      "size": 1935180,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/audio/music/garage.ogg": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:ab35586d07998f709456503758c41df51552b852acb65d22466a01533f06d4b6",
+      "shipped": true,
+      "size": 2535304,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/audio/music/street.ogg": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:c12f734761e8d28bcd69211c4a1911363052da3420d568ad3c9f0d852e9a15bb",
+      "shipped": true,
+      "size": 2259593,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/audio/music/title.ogg": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:8f58632c0824ee35908058b653d0bf575841844fc3e6f884344ff5e131bd3de6",
+      "shipped": true,
+      "size": 2339654,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/audio/sfx/block.ogg": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:6554407701d1f5418429389883b43c7642bc5962b1b664f20f9b8da015300057",
+      "shipped": true,
+      "size": 9703,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/audio/sfx/body_fall.ogg": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:aa3911f6cfbea8bcf8220fb961a52957314259ac9ed3f2709892d12eb91d74c0",
+      "shipped": true,
+      "size": 10561,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/audio/sfx/boss_roar.ogg": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:270c58d60a3c1dee0ca0886c0ac64ea976bc3e0bc1b4dc7958cf1e9d594884fc",
+      "shipped": true,
+      "size": 19594,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/audio/sfx/boss_slam.ogg": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:60f114f8a17946e3a67f386189144deb211af251c07ee79732e41a5df6e5b7cd",
+      "shipped": true,
+      "size": 17013,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/audio/sfx/charge.ogg": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:a1ee729ad719ea3b68262ce335bec86d9f0998d50118e9809b64f008d6781fcb",
+      "shipped": true,
+      "size": 13745,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/audio/sfx/charge_up.ogg": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:4f43f52eb5bec4b486dfdfa9780aa2fbdfe52c0fe9cdcd96a20cd169d036ced6",
+      "shipped": true,
+      "size": 12522,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/audio/sfx/combo_rank.ogg": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:0ffd34b50ff9e6470b6a1faeb250ff25908e289468cb208c8e2cbaf62974fb4b",
+      "shipped": true,
+      "size": 12136,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/audio/sfx/crate_break.ogg": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:e6c59604084f083efbbc8d630bbb7f1d95541c94370878be7eea1a6c49e22881",
+      "shipped": true,
+      "size": 13862,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/audio/sfx/go.ogg": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:860aab2e86d9fce4730073d9fa99102e6963b2919f28389ac7be2ff8a2e16ca7",
+      "shipped": true,
+      "size": 14934,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/audio/sfx/grab.ogg": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:366b156e8490a614a009bc05fad9c3bb750288a1e3b4b443c4dfe31d3d020674",
+      "shipped": true,
+      "size": 7076,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/audio/sfx/guard_break.ogg": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:3c7597ca7e4b369d865f5dd11c66e5aae56c88783e3174751e066f5493c6ae8a",
+      "shipped": true,
+      "size": 6245,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/audio/sfx/heal.ogg": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:16ba3434df91a1d31049867a51af7c15cb632a3cdddfc4abb6aa9c82cad4e5a2",
+      "shipped": true,
+      "size": 11871,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/audio/sfx/hit_heavy.ogg": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:0da89b2b0afa2504454d0b6687e90acc5dedf2075ff254a86f80fa3efdeef3c7",
+      "shipped": true,
+      "size": 9641,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/audio/sfx/hit_light.ogg": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:7f50240ee4e706ed8ea1f9112cb7ecfcfbeab552cce2f478990e9bae22ec575b",
+      "shipped": true,
+      "size": 8018,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/audio/sfx/jump.ogg": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:df2d3ad00e9a2f5d99b48b5b38b59222cd234e4e41eeb74edda8670d56f37c59",
+      "shipped": true,
+      "size": 5375,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/audio/sfx/knife_throw.ogg": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:304cb72c7f7a3fcfd1820376e0af72558c1d299ce1fc20c92c4239623e41615d",
+      "shipped": true,
+      "size": 9529,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/audio/sfx/ko.ogg": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:a23abb6721739f6b4e02a379a28c50f3cda1b184ad91867bfb825fea4762e505",
+      "shipped": true,
+      "size": 6034,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/audio/sfx/land.ogg": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:1979f32695baacd6d5068959187d2caa1f314a1935276226ffecd053f138350b",
+      "shipped": true,
+      "size": 5476,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/audio/sfx/pickup.ogg": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:c337e1569c46685aab083753f952371185e39db8f1eee8d9e77c7c3e11f43acc",
+      "shipped": true,
+      "size": 8396,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/audio/sfx/roll.ogg": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:9f0649c00e2aca63c3cda7da01aa156e9cc1d3926df8d693b87b465a1b414867",
+      "shipped": true,
+      "size": 9690,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/audio/sfx/sign_hit.ogg": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:1cfff4083c3c39539fa0be0daac7f63398cf3d259ff5c0f323ac748d95720fdb",
+      "shipped": true,
+      "size": 9336,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/audio/sfx/ui_back.ogg": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:f7383006b844a8f1afa76538de80a07175d52c7e7d2ee22ce73890aba8ac3f4e",
+      "shipped": true,
+      "size": 7794,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/audio/sfx/ui_confirm.ogg": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:9c18afac0a0c8228033f4065c44592be08ce3557935e49d86bc1709ff7ee9144",
+      "shipped": true,
+      "size": 10430,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/audio/sfx/ui_move.ogg": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:124e251cbb28e7a0d7f90c1dafe4c0a87817945e1bdf09a5e44b519256cd8831",
+      "shipped": true,
+      "size": 8258,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/audio/sfx/whoosh_heavy.ogg": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:256884c35b31be81d048e845a4eddfd680ae31f29c1b72c32531c3764c2a4a7c",
+      "shipped": true,
+      "size": 9323,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/audio/sfx/whoosh_light.ogg": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:a6678f6b3ee009c71d39fa3ecccc11257e65627d3c9fd655b722983a08419b08",
+      "shipped": true,
+      "size": 7724,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/bg/garage_a.png": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:8c36dd6abaaaf1870077c2b9dcd90a1afa4a7893597a77e0192bc4332f3f9ad4",
+      "shipped": true,
+      "size": 241307,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/bg/garage_b.png": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:31e1f0ea8d89e2201f609cf75175c6689f3570a96da1499a5de2a171ecdd09a4",
+      "shipped": true,
+      "size": 254538,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/bg/garage_c.png": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:4b781687fa3604166e85e0025f2c53564cb8bcc5caf734a56188c803987ade5f",
+      "shipped": true,
+      "size": 233200,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/bg/rooftop.png": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:4434343aa6c8176909ad6e5aa212c2f18a76fd2abc1fed36fc7bc294757d52b2",
+      "shipped": true,
+      "size": 350833,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/bg/street_a.png": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:40fc312050449085db6b7e8e124d78cca989cc214c25b52b104ba2feb5e90a19",
+      "shipped": true,
+      "size": 291378,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/bg/street_b.png": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:c93eac5b4d989bb34a68b63281f0f927a094e87b9c92be85503860a6696e21c0",
+      "shipped": true,
+      "size": 296238,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/bg/street_c.png": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:1e665d2556d8b3d6d73c2e25680378c543a25923b517367cb827e252c837ded7",
+      "shipped": true,
+      "size": 299665,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/sprites/boss.png": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:96f67bcc210b6881196f0aec8b4fd126c3e9a842bb4b9144027f0223caf9705d",
+      "shipped": true,
+      "size": 359124,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": [],
+      "versions": {
+        "sha256:2553e74bd602afaefdfe1496a4638cfd1c67eab59b6b3f887d4655527b716f33": {
+          "generator": {},
+          "inputs": [],
+          "license": {},
+          "origin": "unknown",
+          "regions": [],
+          "sha256": "sha256:2553e74bd602afaefdfe1496a4638cfd1c67eab59b6b3f887d4655527b716f33",
+          "size": 267088,
+          "source": {},
+          "transformations": [],
+          "usedBy": []
+        }
+      }
+    },
+    "assets/game/sprites/fx_block.png": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:c11d1c8d54704c5205a12c4a57fbbb00d8a6480993aef6f3dabc5d8e75c603e6",
+      "shipped": true,
+      "size": 921,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/sprites/fx_burst.png": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:7d49cca8d72babf01e901fcfca564fa58829c47bae18e44084dc72f7fcf0b110",
+      "shipped": true,
+      "size": 4904,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/sprites/fx_dust.png": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:1514cc706e4d48f873d70c735b338307d0df7feef26e770ca602d8b03ab64325",
+      "shipped": true,
+      "size": 1028,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/sprites/fx_orb.png": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:e9ed7eccf1127963ad398693ca162832dc2a32a0b1bcf1cbabab0f83b8349ccd",
+      "shipped": true,
+      "size": 684,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/sprites/fx_shockwave.png": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [
+        "scripts/world/projectile.gd"
+      ],
+      "regions": [],
+      "sha256": "sha256:77f2225f289c90f080f2643cc7787ee8689c50c7af2c985ef028f77c3941616c",
+      "shipped": true,
+      "size": 2884,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [
+        "scripts/world/projectile.gd"
+      ],
+      "used": true,
+      "usedBy": []
+    },
+    "assets/game/sprites/fx_slash.png": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:c79ae23833b4260bb3fca2575e6a76df288ecfb7337d785a4bd0e098a0d10eff",
+      "shipped": true,
+      "size": 1220,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/sprites/fx_spark.png": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:c215af20ec9b84cff6a8cc27e1bd447ddb36b127078bafa29dc682a0c2482f1a",
+      "shipped": true,
+      "size": 1031,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/sprites/fx_stars.png": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:06df85fb7f574acd655a4aacba60d7190152adb19bbe3f239eb891f649dddd33",
+      "shipped": true,
+      "size": 805,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/sprites/grunt.png": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:d0ced2d98a3a2e8fde80ca80dbfd5f190e2695efc22dfc08d5e4ff864fa12bce",
+      "shipped": true,
+      "size": 78250,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": [],
+      "versions": {
+        "sha256:62af783de2b762d3e34ba4cd8c6d0aa144e05004dde80ed85cb11fbbfeb84602": {
+          "generator": {},
+          "inputs": [],
+          "license": {},
+          "origin": "unknown",
+          "regions": [],
+          "sha256": "sha256:62af783de2b762d3e34ba4cd8c6d0aa144e05004dde80ed85cb11fbbfeb84602",
+          "size": 47139,
+          "source": {},
+          "transformations": [],
+          "usedBy": []
+        }
+      }
+    },
+    "assets/game/sprites/knife.png": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:c5aadb38c4fa5f9d19483219702be67db82f2dba86fa955e285d2d9e8b8dce1a",
+      "shipped": true,
+      "size": 82596,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": [],
+      "versions": {
+        "sha256:cc3e330bcaf480950d64db8207f8ec407948c65f33f1218f79dd8601807a35e4": {
+          "generator": {},
+          "inputs": [],
+          "license": {},
+          "origin": "unknown",
+          "regions": [],
+          "sha256": "sha256:cc3e330bcaf480950d64db8207f8ec407948c65f33f1218f79dd8601807a35e4",
+          "size": 43998,
+          "source": {},
+          "transformations": [],
+          "usedBy": []
+        }
+      }
+    },
+    "assets/game/sprites/nova.png": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:3f56cb92d094875bc0de7879a7964121f85fcd97b61189b05bcc60fc6e31a0a8",
+      "shipped": true,
+      "size": 234304,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": [],
+      "versions": {
+        "sha256:7c2f99d2efc901be31dd03ad9ab75f3f656c7c7742e4c298fa1dd30683486009": {
+          "generator": {},
+          "inputs": [],
+          "license": {},
+          "origin": "unknown",
+          "regions": [],
+          "sha256": "sha256:7c2f99d2efc901be31dd03ad9ab75f3f656c7c7742e4c298fa1dd30683486009",
+          "size": 236288,
+          "source": {},
+          "transformations": [],
+          "usedBy": []
+        },
+        "sha256:cd31d75cc5d9b28c92ea61099cfc887d304e926451fd14f306d9adf369ab1220": {
+          "generator": {},
+          "inputs": [],
+          "license": {},
+          "origin": "unknown",
+          "regions": [],
+          "sha256": "sha256:cd31d75cc5d9b28c92ea61099cfc887d304e926451fd14f306d9adf369ab1220",
+          "size": 207356,
+          "source": {},
+          "transformations": [],
+          "usedBy": []
+        }
+      }
+    },
+    "assets/game/sprites/props_can.png": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:a32abf702e8d068d3a7208e36064f00cf166275c70b96a399ac8add90bd56ed5",
+      "shipped": true,
+      "size": 433,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/sprites/props_crate.png": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [
+        "scripts/world/projectile.gd"
+      ],
+      "regions": [],
+      "sha256": "sha256:129d5948c2131b423b7c38da2f64e0dd6498e2a1f889cd40d9b3d5d7c47ab782",
+      "shipped": true,
+      "size": 1631,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [
+        "scripts/world/projectile.gd"
+      ],
+      "used": true,
+      "usedBy": []
+    },
+    "assets/game/sprites/props_crate_broken.png": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [
+        "scripts/world/stage.gd"
+      ],
+      "regions": [],
+      "sha256": "sha256:62feb9fb966745bec2731f94648db6e5df377eec75564cc5c711087bdee63268",
+      "shipped": true,
+      "size": 1816,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [
+        "scripts/world/stage.gd"
+      ],
+      "used": true,
+      "usedBy": []
+    },
+    "assets/game/sprites/props_knife.png": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [
+        "scripts/world/projectile.gd"
+      ],
+      "regions": [],
+      "sha256": "sha256:5d5721e96d9c2e3ac23d235f58bbce175dc592a391390c73abc337721243b5cc",
+      "shipped": true,
+      "size": 287,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [
+        "scripts/world/projectile.gd"
+      ],
+      "used": true,
+      "usedBy": []
+    },
+    "assets/game/sprites/props_noodle.png": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:4cf89af014ec363c631e931642fad34c320eae01adac4be6ab335efe2383768a",
+      "shipped": true,
+      "size": 578,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/sprites/props_sign.png": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:4e2dec9daa9569b08e78c41c2be3b3a5e5fea37dedbdc2772f75c6c249f80698",
+      "shipped": true,
+      "size": 1536,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/sprites/props_tires.png": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:9e4eac07fc182c481f396cd83f562fcb428f97d8a341ec51a806aacbfbad0cb5",
+      "shipped": true,
+      "size": 1951,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/sprites/props_trashcan.png": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:60b19bf0ab8f5b5c3a3afe8be4ebc6e2f84bde56f74a4ad1e1069ba023b043be",
+      "shipped": true,
+      "size": 1680,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/sprites/shield.png": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:21b09380a64417d204558f1d243aa5bcce3c4a8883a35fd1d625242647c1287a",
+      "shipped": true,
+      "size": 123581,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": [],
+      "versions": {
+        "sha256:8966610163563bf163c045c6d7e0d65e72af3baff6c32e91db5b5c19d69bddc6": {
+          "generator": {},
+          "inputs": [],
+          "license": {},
+          "origin": "unknown",
+          "regions": [],
+          "sha256": "sha256:8966610163563bf163c045c6d7e0d65e72af3baff6c32e91db5b5c19d69bddc6",
+          "size": 74699,
+          "source": {},
+          "transformations": [],
+          "usedBy": []
+        }
+      }
+    },
+    "assets/game/ui/cover.jpg": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:daa8a3f481b5a2a5ba04a609e5b2cb9979710c6d2a5caf6fe534a4a88dcfb4dd",
+      "shipped": false,
+      "size": 303846,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/game/ui/keyart.png": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [
+        "scripts/ui/title_screen.gd"
+      ],
+      "regions": [],
+      "sha256": "sha256:785ffef593233e170e733b2cab7a0cf08b9a96572b40f65bc2d459c48af7ccfa",
+      "shipped": true,
+      "size": 294149,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [
+        "scripts/ui/title_screen.gd"
+      ],
+      "used": true,
+      "usedBy": []
+    },
+    "assets/game/ui/loading-background.webp": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [],
+      "regions": [],
+      "sha256": "sha256:fa609f309a58ab146dc4a43f1bc86b19a7d734be13d8d757eeced740d7d101fe",
+      "shipped": true,
+      "size": 121880,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [],
+      "used": false,
+      "usedBy": []
+    },
+    "assets/share/favicon.png": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [
+        "game-sharing.json"
+      ],
+      "regions": [],
+      "sha256": "sha256:bfada786b573e6c363dcedabce594a1b5d74279c67bdc350d3036c7c1e52bbd0",
+      "shipped": true,
+      "size": 33326,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [
+        "game-sharing.json"
+      ],
+      "used": true,
+      "usedBy": []
+    },
+    "assets/share/og.png": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "unknown",
+      "referenceEvidence": [
+        "game-sharing.json"
+      ],
+      "regions": [],
+      "sha256": "sha256:81726ca8d0d2f9ea8a27cd615774781104fd7b1adc85336b102d7e03d7c5192d",
+      "shipped": true,
+      "size": 1288945,
+      "source": {},
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [
+        "game-sharing.json"
+      ],
+      "used": true,
+      "usedBy": []
+    },
+    "assets/template/fonts/Barlow-Bold.subset.woff2": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "template",
+      "referenceEvidence": [
+        "assets/template/fonts/ui_bold.tres"
+      ],
+      "regions": [],
+      "sha256": "sha256:ed38a479e536218c903c742d3c759e02139d8575cfc5e706b069a0eba48adc07",
+      "shipped": true,
+      "size": 28832,
+      "source": {
+        "starterId": "game-scroller-v61"
+      },
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [
+        "assets/template/fonts/ui_bold.tres"
+      ],
+      "used": true,
+      "usedBy": []
+    },
+    "assets/template/fonts/Barlow-Medium.subset.woff2": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "template",
+      "referenceEvidence": [
+        "assets/template/fonts/ui_medium.tres"
+      ],
+      "regions": [],
+      "sha256": "sha256:2d9fbac9ff5d485132dccb46954d78d0db44709305f57087803850e944ba48f0",
+      "shipped": true,
+      "size": 27860,
+      "source": {
+        "starterId": "game-scroller-v61"
+      },
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [
+        "assets/template/fonts/ui_medium.tres"
+      ],
+      "used": true,
+      "usedBy": []
+    },
+    "assets/template/fonts/Barlow-Regular.subset.woff2": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "template",
+      "referenceEvidence": [
+        "assets/template/fonts/ui_regular.tres"
+      ],
+      "regions": [],
+      "sha256": "sha256:e3d52957c396c277580b650cb43d70c987320517dba3e15ad0ebbbe9acd62988",
+      "shipped": true,
+      "size": 27948,
+      "source": {
+        "starterId": "game-scroller-v61"
+      },
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [
+        "assets/template/fonts/ui_regular.tres"
+      ],
+      "used": true,
+      "usedBy": []
+    },
+    "assets/template/fonts/NotoSansSC-VF.subset.woff2": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {
+        "id": "OFL-1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      },
+      "origin": "template",
+      "referenceEvidence": [
+        "assets/template/fonts/noto_sans_sc_bold.tres",
+        "assets/template/fonts/noto_sans_sc_medium.tres",
+        "assets/template/fonts/noto_sans_sc_regular.tres"
+      ],
+      "regions": [],
+      "sha256": "sha256:38f4c5f927f746b3dfa4c3a5d7edf0b7a3e828e27438418fa54f9e1565289412",
+      "shipped": true,
+      "size": 1869368,
+      "source": {
+        "name": "NotoSansSC-VF.subset.woff2",
+        "starterId": "game-scroller-v61"
+      },
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [
+        "assets/template/fonts/noto_sans_sc_bold.tres",
+        "assets/template/fonts/noto_sans_sc_medium.tres",
+        "assets/template/fonts/noto_sans_sc_regular.tres"
+      ],
+      "used": true,
+      "usedBy": []
+    },
+    "assets/template/fonts/display/ChakraPetch-Bold.subset.woff2": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "template",
+      "referenceEvidence": [
+        "assets/template/fonts/display/display_heading.tres",
+        "assets/template/fonts/display/display_heading_small.tres"
+      ],
+      "regions": [],
+      "sha256": "sha256:2d18d50a816bbfad0a7d8614d46cec065076b05124241e75d16e84ac754c7237",
+      "shipped": true,
+      "size": 11936,
+      "source": {
+        "starterId": "game-scroller-v61"
+      },
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [
+        "assets/template/fonts/display/display_heading.tres",
+        "assets/template/fonts/display/display_heading_small.tres"
+      ],
+      "used": true,
+      "usedBy": []
+    },
+    "assets/template/fonts/display/ZCOOLQingKeHuangYou-Regular.subset.woff2": {
+      "declaredUseEvidence": [],
+      "generator": {},
+      "inputs": [],
+      "license": {},
+      "origin": "template",
+      "referenceEvidence": [
+        "assets/template/fonts/display/display_heading.tres"
+      ],
+      "regions": [],
+      "sha256": "sha256:7358992690863400c1097f04d705a806e180f333c0b625d9f377a6567cc003e4",
+      "shipped": true,
+      "size": 1620420,
+      "source": {
+        "starterId": "game-scroller-v61"
+      },
+      "status": "present",
+      "transformations": [],
+      "useEvidence": [
+        "assets/template/fonts/display/display_heading.tres"
+      ],
+      "used": true,
+      "usedBy": []
+    }
+  },
+  "discoveries": {},
+  "downloads": {},
+  "export": {
+    "coverage": "verified",
+    "hostMedia": [
+      {
+        "contentMatches": [],
+        "path": "index.apple-touch-icon.png",
+        "sha256": "sha256:01d4f63e525941e06ce74f5187dad030d20a8d52a07ce365ae4e94af97a3b1f5",
+        "size": 11944,
+        "sourcePaths": []
+      },
+      {
+        "contentMatches": [],
+        "path": "index.icon.png",
+        "sha256": "sha256:ad3c35ad0facf487c618204bd98db543034fc95224eadc7f08c7a9ff38d5b3b5",
+        "size": 5700,
+        "sourcePaths": []
+      },
+      {
+        "contentMatches": [],
+        "path": "index.png",
+        "sha256": "sha256:3cb4495c0b98dfbe4b663cbf2b6836473572339beb66d902367893162a70be0e",
+        "size": 21443,
+        "sourcePaths": []
+      },
+      {
+        "contentMatches": [],
+        "path": "loading-background.webp",
+        "sha256": "sha256:fa609f309a58ab146dc4a43f1bc86b19a7d734be13d8d757eeced740d7d101fe",
+        "size": 121880,
+        "sourcePaths": [
+          "assets/game/ui/loading-background.webp"
+        ]
+      },
+      {
+        "contentMatches": [],
+        "path": "share/81726ca8d0d2f9ea8a27cd615774781104fd7b1adc85336b102d7e03d7c5192d.png",
+        "sha256": "sha256:81726ca8d0d2f9ea8a27cd615774781104fd7b1adc85336b102d7e03d7c5192d",
+        "size": 1288945,
+        "sourcePaths": [
+          "assets/share/og.png"
+        ]
+      },
+      {
+        "contentMatches": [],
+        "path": "share/bfada786b573e6c363dcedabce594a1b5d74279c67bdc350d3036c7c1e52bbd0.png",
+        "sha256": "sha256:bfada786b573e6c363dcedabce594a1b5d74279c67bdc350d3036c7c1e52bbd0",
+        "size": 33326,
+        "sourcePaths": [
+          "assets/share/favicon.png"
+        ]
+      }
+    ],
+    "pckSha256": "sha256:d6242adf5b1b9ef844976575fc99244d046ef902d6f7994745b030523cf8f5c7",
+    "profile": "release",
+    "sourceFingerprint": "sha256:bad7722733f21bf280c2ee4c7f1343aad40335df3e4ac6e327f611c52081aaba"
+  },
+  "procedures": {},
+  "summary": {
+    "ancestry": {
+      "ai": {
+        "retained": 0,
+        "shipped": 0,
+        "used": 0
+      },
+      "catalog": {
+        "retained": 0,
+        "shipped": 0,
+        "used": 0
+      },
+      "procedural": {
+        "retained": 0,
+        "shipped": 0,
+        "used": 0
+      }
+    },
+    "derivatives": {
+      "retained": 0,
+      "shipped": 0,
+      "used": 0
+    },
+    "exportedHostMedia": {
+      "paths": 6,
+      "uniqueHashes": 6,
+      "unmatchedSourcePaths": 3
+    },
+    "files": {
+      "downloaded": 0,
+      "retained": 69,
+      "shipped": 68,
+      "used": 13
+    },
+    "origins": {
+      "ai": {
+        "retained": 0,
+        "shipped": 0,
+        "used": 0
+      },
+      "catalog": {
+        "retained": 0,
+        "shipped": 0,
+        "used": 0
+      },
+      "derivative": {
+        "retained": 0,
+        "shipped": 0,
+        "used": 0
+      },
+      "external": {
+        "retained": 0,
+        "shipped": 0,
+        "used": 0
+      },
+      "procedural": {
+        "retained": 0,
+        "shipped": 0,
+        "used": 0
+      },
+      "template": {
+        "retained": 6,
+        "shipped": 6,
+        "used": 6
+      },
+      "unknown": {
+        "retained": 63,
+        "shipped": 62,
+        "used": 7
+      }
+    },
+    "packs": {
+      "discovered": 0,
+      "downloaded": 0,
+      "shipped": 0,
+      "used": 0
+    },
+    "proceduralSystems": {
+      "retained": 0,
+      "used": 0
+    },
+    "spriteRegions": {
+      "retained": 0,
+      "shipped": 0,
+      "used": 0
+    },
+    "visualCoverage": {
+      "approvedRevision": 2,
+      "blueprintId": "gbp_9cec6eaeac840e5b6bda1c4a",
+      "committedRoles": 10,
+      "expectedDigest": "9583954f6d83f628efd69ca18695df8ed65dd21ef5d14e2f8a8ff58778f8bfa5",
+      "fulfilledRoles": 0,
+      "roles": [
+        {
+          "id": "player_fighter",
+          "reasons": [
+            "unresolved"
+          ],
+          "status": "unresolved"
+        },
+        {
+          "id": "grunt_enemy",
+          "reasons": [
+            "unresolved"
+          ],
+          "status": "unresolved"
+        },
+        {
+          "id": "shield_enemy",
+          "reasons": [
+            "unresolved"
+          ],
+          "status": "unresolved"
+        },
+        {
+          "id": "knife_enemy",
+          "reasons": [
+            "unresolved"
+          ],
+          "status": "unresolved"
+        },
+        {
+          "id": "final_boss",
+          "reasons": [
+            "unresolved"
+          ],
+          "status": "unresolved"
+        },
+        {
+          "id": "pickup_weapons",
+          "reasons": [
+            "unresolved"
+          ],
+          "status": "unresolved"
+        },
+        {
+          "id": "two_stage_arenas",
+          "reasons": [
+            "unresolved"
+          ],
+          "status": "unresolved"
+        },
+        {
+          "id": "combat_fx",
+          "reasons": [
+            "unresolved"
+          ],
+          "status": "unresolved"
+        },
+        {
+          "id": "game_hud",
+          "reasons": [
+            "unresolved"
+          ],
+          "status": "unresolved"
+        },
+        {
+          "id": "game_shell",
+          "reasons": [
+            "unresolved"
+          ],
+          "status": "unresolved"
+        }
+      ],
+      "search": {
+        "checkedPages": 0,
+        "outcomes": 0,
+        "overflowEvents": 0,
+        "requests": 0
+      },
+      "selectedButUnusedAssets": [],
+      "staleRenderedEvidence": [],
+      "status": "incomplete",
+      "unexplainedFallbacks": [],
+      "unresolvedRoles": [
+        "player_fighter",
+        "grunt_enemy",
+        "shield_enemy",
+        "knife_enemy",
+        "final_boss",
+        "pickup_weapons",
+        "two_stage_arenas",
+        "combat_fx",
+        "game_hud",
+        "game_shell"
+      ],
+      "visualQuality": "requires_agent_review"
+    }
+  },
+  "version": 1,
+  "visualCoverage": {
+    "attempts": {},
+    "expected": {
+      "approvedRevision": 2,
+      "blueprintId": "gbp_9cec6eaeac840e5b6bda1c4a",
+      "digest": "9583954f6d83f628efd69ca18695df8ed65dd21ef5d14e2f8a8ff58778f8bfa5",
+      "roles": [
+        {
+          "description": "你的主角需要统一的原创 2D 横版像素动画，清楚覆盖待机、移动、轻击、重击与连段、跳跃攻击、翻滚、抓投、受击、击倒、拾取及持械动作。",
+          "id": "player_fighter",
+          "label": "你的玩家格斗角色"
+        },
+        {
+          "description": "你的基础近战敌人需要与主角轮廓明显区分，并具备接近、攻击、受击、击退、倒地和退场动画，让常规连段打法一眼可读。",
+          "id": "grunt_enemy",
+          "label": "你的近战杂兵"
+        },
+        {
+          "description": "你的盾兵需要醒目的盾牌、防御方向和破防反馈，并具备格挡、攻击、破防硬直、受击与倒地动画，明确传达其针对打法。",
+          "id": "shield_enemy",
+          "label": "你的盾兵"
+        },
+        {
+          "description": "你的远程敌人需要清晰的蓄势、投掷与飞刀轨迹，以及闪避、受击和倒地动画，使玩家能可靠判断远程威胁。",
+          "id": "knife_enemy",
+          "label": "你的飞刀手"
+        },
+        {
+          "description": "你的唯一最终 Boss 需要独特的大型轮廓、阶段与招式预警，并覆盖攻击、受击、硬直、倒地及阶段变化动画，适合最终战但不借用任何现有角色元素。",
+          "id": "final_boss",
+          "label": "你的最终 Boss"
+        },
+        {
+          "description": "你的木箱和路牌需要同时支持场景物件、拾取武器与命中反馈；轮廓和持握点应清楚，木箱还需具备破损状态。",
+          "id": "pickup_weapons",
+          "label": "你的可拾取木箱与路牌"
+        },
+        {
+          "description": "你的霓虹街道与地下停车场需要严格限定为恰好两关的横向战斗空间，以统一像素风提供可推进边界、波次封锁点和清晰地面深度，不扩充额外关卡。",
+          "id": "two_stage_arenas",
+          "label": "你的两套战斗场景"
+        },
+        {
+          "description": "你的命中火花、重击冲击、破防、击退尘屑、落地、飞刀轨迹和拾取反馈需要简洁高对比，并与顿帧、震屏和连段节奏协同。",
+          "id": "combat_fx",
+          "label": "你的战斗反馈特效"
+        },
+        {
+          "description": "你的正式游戏界面需要覆盖生命、连段计数、战斗评价、Boss 状态、波次推进、操作引导与手机横屏按钮，并保持中英双语下的清晰可读性。",
+          "id": "game_hud",
+          "label": "你的战斗 HUD 与触控层"
+        },
+        {
+          "description": "你的标题、暂停、设置、结算和本地最佳成绩界面需要延续同一游戏化视觉；标题优先使用模板展示字体，正文使用模板正文字体，中文使用模板内 Noto Sans SC。",
+          "id": "game_shell",
+          "label": "你的完整游戏外壳界面"
+        }
+      ]
+    },
+    "overflowEvents": 0,
+    "resolutions": {},
+    "version": 1
+  }
+}

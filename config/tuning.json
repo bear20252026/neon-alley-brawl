@@ -1,0 +1,109 @@
+{
+  "_readme": "All gameplay numbers live here. Units: world pixels (the world is drawn at 2x), seconds, hit points. Frames of hitstop are at 60 fps.",
+  "world": {
+    "gravity": 900.0,
+    "depth_tolerance": 12.0,
+    "view_height": 360,
+    "min_zoom": 2.0,
+    "edge_margin": 44.0,
+    "min_view_width": 560.0
+  },
+  "player": {
+    "max_hp": 120,
+    "lives": 3,
+    "walk_speed": 118.0,
+    "depth_speed": 78.0,
+    "jump_velocity": 330.0,
+    "jump_air_speed": 128.0,
+    "roll_speed": 250.0,
+    "roll_time": 0.36,
+    "roll_invuln": [0.02, 0.3],
+    "roll_cooldown": 0.12,
+    "respawn_invuln": 2.2,
+    "getup_invuln": 1.0,
+    "input_buffer": 0.18,
+    "combo_reset": 0.55,
+    "grab_range": 30.0,
+    "grab_hold_time": 1.8,
+    "grab_knees_before_throw": 3,
+    "pickup_range": 28.0,
+    "crate_walk_speed": 82.0,
+    "sign_durability": 7,
+    "hurt_time": 0.32,
+    "down_time": 0.75
+  },
+  "moves": {
+    "_readme": "startup/active/recovery in seconds. reach = [near, far] in front of the attacker. launch = upward velocity given to the victim. knock = horizontal push. hitstop = frames. shake = trauma 0..1.",
+    "jab":       {"frame": "jab",       "startup": 0.05, "active": 0.07, "recovery": 0.14, "damage": 6,  "reach": [4, 44],  "knock": 40,  "stun": 0.34, "hitstop": 3, "shake": 0.10, "sfx": "hit_light", "whoosh": "whoosh_light", "fx": "spark", "lunge": 30},
+    "cross":     {"frame": "cross",     "startup": 0.06, "active": 0.07, "recovery": 0.16, "damage": 7,  "reach": [4, 48],  "knock": 50,  "stun": 0.36, "hitstop": 4, "shake": 0.12, "sfx": "hit_light", "whoosh": "whoosh_light", "fx": "spark", "lunge": 40},
+    "highkick":  {"frame": "highkick",  "startup": 0.09, "active": 0.09, "recovery": 0.30, "damage": 11, "reach": [6, 56],  "knock": 170, "launch": 170, "knockdown": true, "hitstop": 7, "shake": 0.35, "sfx": "hit_heavy", "whoosh": "whoosh_heavy", "fx": "burst", "lunge": 60, "finisher": true},
+    "uppercut":  {"frame": "uppercut",  "startup": 0.08, "active": 0.10, "recovery": 0.30, "damage": 14, "reach": [2, 42],  "knock": 30,  "launch": 330, "knockdown": true, "hitstop": 8, "shake": 0.4, "sfx": "hit_heavy", "whoosh": "whoosh_heavy", "fx": "burst", "lunge": 50, "finisher": true, "guard_break": true},
+    "heavy":     {"frame": "sidekick",  "windup_frame": "heavy_windup", "startup": 0.2, "active": 0.1, "recovery": 0.32, "damage": 16, "reach": [8, 62], "knock": 260, "launch": 120, "knockdown": true, "hitstop": 8, "shake": 0.45, "sfx": "hit_heavy", "whoosh": "whoosh_heavy", "fx": "burst", "lunge": 90, "guard_break": true, "finisher": true},
+    "jumpkick":  {"frame": "jumpkick",  "startup": 0.04, "active": 0.4,  "recovery": 0.0,  "damage": 13, "reach": [0, 50],  "knock": 180, "launch": 140, "knockdown": true, "hitstop": 6, "shake": 0.3, "sfx": "hit_heavy", "whoosh": "whoosh_heavy", "fx": "burst", "air": true},
+    "grab_knee": {"frame": "grab_knee", "startup": 0.05, "active": 0.06, "recovery": 0.2,  "damage": 7,  "reach": [0, 40],  "knock": 0,   "stun": 0.5, "hitstop": 5, "shake": 0.18, "sfx": "hit_heavy", "whoosh": "", "fx": "spark"},
+    "throw":     {"frame": "throw",     "startup": 0.14, "active": 0.05, "recovery": 0.3,  "damage": 20, "knock": 0, "hitstop": 6, "shake": 0.45, "sfx": "body_fall", "fx": "dust", "thrown_speed": 300, "thrown_damage": 14},
+    "sign_swing": {"frame": "sign_swing", "windup_frame": "sign_windup", "startup": 0.14, "active": 0.1, "recovery": 0.26, "damage": 14, "reach": [6, 78], "knock": 220, "launch": 110, "knockdown": true, "hitstop": 7, "shake": 0.4, "sfx": "sign_hit", "whoosh": "whoosh_heavy", "fx": "burst", "guard_break": true, "finisher": true, "slash": true},
+    "sign_smash": {"frame": "sign_smash", "windup_frame": "sign_windup", "startup": 0.24, "active": 0.1, "recovery": 0.36, "damage": 22, "reach": [10, 84], "knock": 120, "launch": 240, "knockdown": true, "hitstop": 9, "shake": 0.6, "sfx": "sign_hit", "whoosh": "whoosh_heavy", "fx": "burst", "guard_break": true, "finisher": true, "shockwave": true},
+    "crate_throw": {"frame": "crate_throw", "startup": 0.12, "active": 0.05, "recovery": 0.28, "damage": 28, "projectile_speed": 330}
+  },
+  "combo_chain": {
+    "_readme": "What the next light / heavy press turns into after each move.",
+    "idle":  {"light": "jab",   "heavy": "heavy"},
+    "jab":   {"light": "cross", "heavy": "uppercut"},
+    "cross": {"light": "highkick", "heavy": "uppercut"}
+  },
+  "combo": {
+    "window": 2.2,
+    "tiers": [
+      {"hits": 5,  "key": "combo.tier1", "color": "#35f0ff"},
+      {"hits": 10, "key": "combo.tier2", "color": "#8cff5a"},
+      {"hits": 18, "key": "combo.tier3", "color": "#ffb13b"},
+      {"hits": 30, "key": "combo.tier4", "color": "#ff3fa4"}
+    ],
+    "score_per_damage": 10,
+    "multiplier_per_10_hits": 0.5
+  },
+  "enemies": {
+    "grunt": {
+      "name_key": "enemy.grunt", "sprite": "grunt", "hp": 58, "speed": 70.0, "depth_speed": 50.0, "score": 400,
+      "attack": {"windup": 0.42, "active": 0.1, "recovery": 0.5, "damage": 9, "reach": [4, 40], "knock": 90, "lunge": 36},
+      "think": [0.35, 1.1], "aggression": 0.8, "grab_immune": false
+    },
+    "shield": {
+      "name_key": "enemy.shield", "sprite": "shield", "hp": 96, "speed": 46.0, "depth_speed": 36.0, "score": 700,
+      "attack": {"windup": 0.62, "active": 0.14, "recovery": 0.7, "damage": 13, "reach": [4, 52], "knock": 240, "lunge": 70, "knockdown": true},
+      "think": [0.6, 1.4], "aggression": 0.6, "guard": true, "guard_break_time": 1.9, "chip_push": 70
+    },
+    "knife": {
+      "name_key": "enemy.knife", "sprite": "knife", "hp": 44, "speed": 88.0, "depth_speed": 70.0, "score": 600,
+      "attack": {"windup": 0.55, "active": 0.08, "recovery": 0.55, "damage": 10, "knife_speed": 250.0},
+      "keep_distance": [130, 210], "flee_distance": 70, "flee_cooldown": 2.4, "think": [0.8, 1.6], "aggression": 0.7
+    },
+    "boss": {
+      "name_key": "enemy.boss", "sprite": "boss", "hp": 820, "speed": 58.0, "depth_speed": 44.0, "score": 10000,
+      "poise": 70, "stun_time": 2.2, "phase2_at": 0.5, "phase2_speed_mult": 1.25,
+      "punch": {"windup": 0.55, "active": 0.12, "recovery": 0.55, "damage": 16, "reach": [10, 74], "knock": 260, "knockdown": true},
+      "swipe": {"windup": 0.45, "active": 0.14, "recovery": 0.5, "damage": 12, "reach": [-10, 80], "knock": 200, "knockdown": true},
+      "slam": {"windup": 0.9, "active": 0.1, "recovery": 0.9, "damage": 20, "reach": [0, 60], "wave_speed": 190.0, "wave_damage": 14},
+      "charge": {"windup": 0.7, "speed": 330.0, "time": 1.3, "damage": 18, "recovery": 0.9},
+      "summon": ["grunt", "knife"]
+    }
+  },
+  "items": {
+    "noodle": {"heal": 45},
+    "can": {"heal": 20}
+  },
+  "ai": {"_readme": "How many enemies may commit to an attack at once (the rest circle and wait).", "melee_attackers": 2, "melee_attackers_first_zone": 1, "knife_throwers": 1},
+  "camera": {
+    "follow_lerp": 5.0,
+    "lead": 40.0,
+    "lock_lerp": 3.5,
+    "shake_max_offset": 9.0,
+    "shake_decay": 2.2,
+    "zoom_punch": 0.06
+  },
+  "rank": {
+    "_readme": "Stage rank from a 0..100 performance index.",
+    "thresholds": [["S", 88], ["A", 72], ["B", 55], ["C", 38], ["D", 0]]
+  }
+}

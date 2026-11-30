@@ -1,0 +1,561 @@
+{
+  "_readme": "Stages play in order. Each stage scrolls through background segments; zones lock the camera at x until every wave is cleared. Spawn 'side' is left/right of the locked view, 'lane' is 0 (back) .. 1 (front) of the walk band, 'delay' is seconds after the wave starts. A wave starts when the previous one has at most 'next_when_alive' enemies left.",
+  "stages": [
+    {
+      "id": "street",
+      "title_key": "stage.street",
+      "subtitle_key": "stage.street_sub",
+      "music": "street",
+      "segments": [
+        "street_a",
+        "street_b",
+        "street_c",
+        "street_a"
+      ],
+      "band": [
+        252,
+        350
+      ],
+      "ambient": "rain",
+      "tint": "#e8d8ff",
+      "player_start": 110,
+      "exit_x": 2480,
+      "par_time": 240,
+      "props": [
+        {
+          "type": "crate",
+          "x": 300,
+          "lane": 0.2
+        },
+        {
+          "type": "trashcan",
+          "x": 760,
+          "lane": 0.05,
+          "drop": "can"
+        },
+        {
+          "type": "sign",
+          "x": 1180,
+          "lane": 0.6
+        },
+        {
+          "type": "crate",
+          "x": 1520,
+          "lane": 0.3,
+          "drop": "noodle"
+        },
+        {
+          "type": "crate",
+          "x": 1560,
+          "lane": 0.75
+        },
+        {
+          "type": "trashcan",
+          "x": 2050,
+          "lane": 0.1,
+          "drop": "noodle"
+        },
+        {
+          "type": "sign",
+          "x": 2120,
+          "lane": 0.8
+        }
+      ],
+      "zones": [
+        {
+          "x": 440,
+          "hint": "hint.first_fight",
+          "waves": [
+            {
+              "spawns": [
+                {
+                  "type": "grunt",
+                  "side": "right",
+                  "lane": 0.3
+                },
+                {
+                  "type": "grunt",
+                  "side": "right",
+                  "lane": 0.8,
+                  "delay": 0.8
+                }
+              ]
+            },
+            {
+              "next_when_alive": 0,
+              "spawns": [
+                {
+                  "type": "grunt",
+                  "side": "left",
+                  "lane": 0.5
+                },
+                {
+                  "type": "grunt",
+                  "side": "right",
+                  "lane": 0.2,
+                  "delay": 0.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "x": 1020,
+          "hint": "hint.knife",
+          "waves": [
+            {
+              "spawns": [
+                {
+                  "type": "grunt",
+                  "side": "right",
+                  "lane": 0.4
+                },
+                {
+                  "type": "knife",
+                  "side": "right",
+                  "lane": 0.8,
+                  "delay": 1.0
+                }
+              ]
+            },
+            {
+              "next_when_alive": 1,
+              "spawns": [
+                {
+                  "type": "grunt",
+                  "side": "left",
+                  "lane": 0.3
+                },
+                {
+                  "type": "grunt",
+                  "side": "right",
+                  "lane": 0.9,
+                  "delay": 0.6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "x": 1640,
+          "hint": "hint.shield",
+          "waves": [
+            {
+              "spawns": [
+                {
+                  "type": "shield",
+                  "side": "right",
+                  "lane": 0.5
+                }
+              ]
+            },
+            {
+              "next_when_alive": 0,
+              "spawns": [
+                {
+                  "type": "grunt",
+                  "side": "left",
+                  "lane": 0.2
+                },
+                {
+                  "type": "shield",
+                  "side": "right",
+                  "lane": 0.7,
+                  "delay": 0.7
+                },
+                {
+                  "type": "knife",
+                  "side": "right",
+                  "lane": 0.1,
+                  "delay": 1.6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "x": 2240,
+          "waves": [
+            {
+              "spawns": [
+                {
+                  "type": "grunt",
+                  "side": "right",
+                  "lane": 0.2
+                },
+                {
+                  "type": "grunt",
+                  "side": "left",
+                  "lane": 0.8,
+                  "delay": 0.4
+                },
+                {
+                  "type": "knife",
+                  "side": "right",
+                  "lane": 0.9,
+                  "delay": 1.2
+                }
+              ]
+            },
+            {
+              "next_when_alive": 1,
+              "spawns": [
+                {
+                  "type": "shield",
+                  "side": "right",
+                  "lane": 0.4
+                },
+                {
+                  "type": "grunt",
+                  "side": "left",
+                  "lane": 0.5,
+                  "delay": 0.8
+                }
+              ]
+            },
+            {
+              "next_when_alive": 0,
+              "spawns": [
+                {
+                  "type": "knife",
+                  "side": "left",
+                  "lane": 0.2
+                },
+                {
+                  "type": "grunt",
+                  "side": "right",
+                  "lane": 0.6,
+                  "delay": 0.4
+                },
+                {
+                  "type": "grunt",
+                  "side": "right",
+                  "lane": 0.95,
+                  "delay": 1.0
+                }
+              ]
+            }
+          ],
+          "hint": "hint.grab"
+        }
+      ]
+    },
+    {
+      "id": "garage",
+      "title_key": "stage.garage",
+      "subtitle_key": "stage.garage_sub",
+      "music": "garage",
+      "segments": [
+        "garage_a",
+        "garage_b",
+        "garage_c",
+        "garage_a"
+      ],
+      "band": [
+        240,
+        352
+      ],
+      "ambient": "dust",
+      "tint": "#d8f2ff",
+      "player_start": 110,
+      "exit_x": 2480,
+      "par_time": 300,
+      "props": [
+        {
+          "type": "tires",
+          "x": 330,
+          "lane": 0.05,
+          "drop": "can"
+        },
+        {
+          "type": "sign",
+          "x": 700,
+          "lane": 0.7
+        },
+        {
+          "type": "crate",
+          "x": 1280,
+          "lane": 0.25,
+          "drop": "noodle"
+        },
+        {
+          "type": "crate",
+          "x": 1320,
+          "lane": 0.8
+        },
+        {
+          "type": "sign",
+          "x": 1820,
+          "lane": 0.4
+        },
+        {
+          "type": "trashcan",
+          "x": 1900,
+          "lane": 0.05,
+          "drop": "noodle"
+        },
+        {
+          "type": "crate",
+          "x": 2150,
+          "lane": 0.6
+        }
+      ],
+      "zones": [
+        {
+          "x": 460,
+          "waves": [
+            {
+              "spawns": [
+                {
+                  "type": "grunt",
+                  "side": "right",
+                  "lane": 0.3
+                },
+                {
+                  "type": "shield",
+                  "side": "right",
+                  "lane": 0.8,
+                  "delay": 0.6
+                }
+              ]
+            },
+            {
+              "next_when_alive": 1,
+              "spawns": [
+                {
+                  "type": "knife",
+                  "side": "left",
+                  "lane": 0.2
+                },
+                {
+                  "type": "grunt",
+                  "side": "right",
+                  "lane": 0.6,
+                  "delay": 0.8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "x": 1060,
+          "waves": [
+            {
+              "spawns": [
+                {
+                  "type": "shield",
+                  "side": "right",
+                  "lane": 0.2
+                },
+                {
+                  "type": "shield",
+                  "side": "left",
+                  "lane": 0.8,
+                  "delay": 0.5
+                }
+              ]
+            },
+            {
+              "next_when_alive": 0,
+              "spawns": [
+                {
+                  "type": "knife",
+                  "side": "right",
+                  "lane": 0.1
+                },
+                {
+                  "type": "knife",
+                  "side": "right",
+                  "lane": 0.9,
+                  "delay": 0.6
+                },
+                {
+                  "type": "grunt",
+                  "side": "left",
+                  "lane": 0.5,
+                  "delay": 1.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "x": 1660,
+          "waves": [
+            {
+              "spawns": [
+                {
+                  "type": "grunt",
+                  "side": "right",
+                  "lane": 0.1
+                },
+                {
+                  "type": "grunt",
+                  "side": "right",
+                  "lane": 0.5,
+                  "delay": 0.3
+                },
+                {
+                  "type": "grunt",
+                  "side": "left",
+                  "lane": 0.9,
+                  "delay": 0.6
+                }
+              ]
+            },
+            {
+              "next_when_alive": 1,
+              "spawns": [
+                {
+                  "type": "shield",
+                  "side": "right",
+                  "lane": 0.4
+                },
+                {
+                  "type": "knife",
+                  "side": "left",
+                  "lane": 0.2,
+                  "delay": 0.8
+                }
+              ]
+            },
+            {
+              "next_when_alive": 0,
+              "spawns": [
+                {
+                  "type": "grunt",
+                  "side": "right",
+                  "lane": 0.7
+                },
+                {
+                  "type": "knife",
+                  "side": "right",
+                  "lane": 0.95,
+                  "delay": 0.8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "x": 2260,
+          "waves": [
+            {
+              "spawns": [
+                {
+                  "type": "shield",
+                  "side": "right",
+                  "lane": 0.3
+                },
+                {
+                  "type": "knife",
+                  "side": "right",
+                  "lane": 0.9,
+                  "delay": 0.6
+                },
+                {
+                  "type": "grunt",
+                  "side": "left",
+                  "lane": 0.6,
+                  "delay": 1.0
+                }
+              ]
+            },
+            {
+              "next_when_alive": 1,
+              "spawns": [
+                {
+                  "type": "shield",
+                  "side": "left",
+                  "lane": 0.2
+                },
+                {
+                  "type": "grunt",
+                  "side": "right",
+                  "lane": 0.7,
+                  "delay": 0.5
+                }
+              ]
+            },
+            {
+              "next_when_alive": 0,
+              "spawns": [
+                {
+                  "type": "knife",
+                  "side": "left",
+                  "lane": 0.9
+                },
+                {
+                  "type": "grunt",
+                  "side": "right",
+                  "lane": 0.1,
+                  "delay": 0.4
+                },
+                {
+                  "type": "grunt",
+                  "side": "right",
+                  "lane": 0.5,
+                  "delay": 0.8
+                },
+                {
+                  "type": "knife",
+                  "side": "right",
+                  "lane": 0.8,
+                  "delay": 1.4
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rooftop",
+      "title_key": "stage.rooftop",
+      "subtitle_key": "stage.rooftop_sub",
+      "music": "boss",
+      "segments": [
+        "rooftop"
+      ],
+      "band": [
+        256,
+        352
+      ],
+      "ambient": "embers",
+      "tint": "#ffe0f4",
+      "player_start": 150,
+      "exit_x": -1,
+      "par_time": 180,
+      "boss": true,
+      "props": [
+        {
+          "type": "crate",
+          "x": 120,
+          "lane": 0.1
+        },
+        {
+          "type": "sign",
+          "x": 720,
+          "lane": 0.9
+        }
+      ],
+      "zones": [
+        {
+          "x": 420,
+          "waves": [
+            {
+              "spawns": [
+                {
+                  "type": "boss",
+                  "side": "right",
+                  "lane": 0.5
+                }
+              ]
+            }
+          ],
+          "hint": "hint.boss"
+        }
+      ]
+    }
+  ]
+}

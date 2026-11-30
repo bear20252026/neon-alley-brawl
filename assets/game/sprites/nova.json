@@ -1,0 +1,49 @@
+{
+ "cell": [
+  129,
+  127
+ ],
+ "anchor": [
+  58,
+  125
+ ],
+ "cols": 8,
+ "frames": {
+  "idle1": 0,
+  "idle2": 1,
+  "jump": 2,
+  "jumpkick": 3,
+  "walk1": 4,
+  "walk2": 5,
+  "walk3": 6,
+  "walk4": 7,
+  "walk5": 8,
+  "walk6": 9,
+  "walk7": 10,
+  "walk8": 11,
+  "jab": 12,
+  "cross": 13,
+  "highkick": 14,
+  "uppercut": 15,
+  "heavy_windup": 16,
+  "sidekick": 17,
+  "roll": 18,
+  "hurt": 19,
+  "down": 20,
+  "getup": 21,
+  "grab": 22,
+  "grab_knee": 23,
+  "throw": 24,
+  "pickup": 25,
+  "victory": 26,
+  "dizzy": 27,
+  "crate_hold": 28,
+  "crate_walk": 29,
+  "crate_throw": 30,
+  "sign_idle": 31,
+  "sign_windup": 32,
+  "sign_swing": 33,
+  "sign_smash": 34,
+  "sign_walk": 35
+ }
+}

@@ -1,0 +1,572 @@
+{
+  "version": 2,
+  "groups": {
+    "game": {
+      "name": "Game",
+      "order": 20
+    },
+    "share": {
+      "name": "Share",
+      "order": 30
+    },
+    "template": {
+      "name": "Template",
+      "order": 0
+    }
+  },
+  "bundles": {},
+  "assets": {
+    "assets/game/audio/music/boss.ogg": {
+      "path": "/manus-storage/game/sha256/e4783be7b39a2fa408f29d4943e3b3db48dccf4ccf94846f9cc1d01781cddb78.ogg",
+      "sha256": "sha256:e4783be7b39a2fa408f29d4943e3b3db48dccf4ccf94846f9cc1d01781cddb78",
+      "size": 1935180,
+      "assetType": "audio",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/audio/music/garage.ogg": {
+      "path": "/manus-storage/game/sha256/ab35586d07998f709456503758c41df51552b852acb65d22466a01533f06d4b6.ogg",
+      "sha256": "sha256:ab35586d07998f709456503758c41df51552b852acb65d22466a01533f06d4b6",
+      "size": 2535304,
+      "assetType": "audio",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/audio/music/street.ogg": {
+      "path": "/manus-storage/game/sha256/c12f734761e8d28bcd69211c4a1911363052da3420d568ad3c9f0d852e9a15bb.ogg",
+      "sha256": "sha256:c12f734761e8d28bcd69211c4a1911363052da3420d568ad3c9f0d852e9a15bb",
+      "size": 2259593,
+      "assetType": "audio",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/audio/music/title.ogg": {
+      "path": "/manus-storage/game/sha256/8f58632c0824ee35908058b653d0bf575841844fc3e6f884344ff5e131bd3de6.ogg",
+      "sha256": "sha256:8f58632c0824ee35908058b653d0bf575841844fc3e6f884344ff5e131bd3de6",
+      "size": 2339654,
+      "assetType": "audio",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/audio/sfx/block.ogg": {
+      "path": "/manus-storage/game/sha256/6554407701d1f5418429389883b43c7642bc5962b1b664f20f9b8da015300057.ogg",
+      "sha256": "sha256:6554407701d1f5418429389883b43c7642bc5962b1b664f20f9b8da015300057",
+      "size": 9703,
+      "assetType": "audio",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/audio/sfx/body_fall.ogg": {
+      "path": "/manus-storage/game/sha256/aa3911f6cfbea8bcf8220fb961a52957314259ac9ed3f2709892d12eb91d74c0.ogg",
+      "sha256": "sha256:aa3911f6cfbea8bcf8220fb961a52957314259ac9ed3f2709892d12eb91d74c0",
+      "size": 10561,
+      "assetType": "audio",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/audio/sfx/boss_roar.ogg": {
+      "path": "/manus-storage/game/sha256/270c58d60a3c1dee0ca0886c0ac64ea976bc3e0bc1b4dc7958cf1e9d594884fc.ogg",
+      "sha256": "sha256:270c58d60a3c1dee0ca0886c0ac64ea976bc3e0bc1b4dc7958cf1e9d594884fc",
+      "size": 19594,
+      "assetType": "audio",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/audio/sfx/boss_slam.ogg": {
+      "path": "/manus-storage/game/sha256/60f114f8a17946e3a67f386189144deb211af251c07ee79732e41a5df6e5b7cd.ogg",
+      "sha256": "sha256:60f114f8a17946e3a67f386189144deb211af251c07ee79732e41a5df6e5b7cd",
+      "size": 17013,
+      "assetType": "audio",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/audio/sfx/charge.ogg": {
+      "path": "/manus-storage/game/sha256/a1ee729ad719ea3b68262ce335bec86d9f0998d50118e9809b64f008d6781fcb.ogg",
+      "sha256": "sha256:a1ee729ad719ea3b68262ce335bec86d9f0998d50118e9809b64f008d6781fcb",
+      "size": 13745,
+      "assetType": "audio",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/audio/sfx/charge_up.ogg": {
+      "path": "/manus-storage/game/sha256/4f43f52eb5bec4b486dfdfa9780aa2fbdfe52c0fe9cdcd96a20cd169d036ced6.ogg",
+      "sha256": "sha256:4f43f52eb5bec4b486dfdfa9780aa2fbdfe52c0fe9cdcd96a20cd169d036ced6",
+      "size": 12522,
+      "assetType": "audio",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/audio/sfx/combo_rank.ogg": {
+      "path": "/manus-storage/game/sha256/0ffd34b50ff9e6470b6a1faeb250ff25908e289468cb208c8e2cbaf62974fb4b.ogg",
+      "sha256": "sha256:0ffd34b50ff9e6470b6a1faeb250ff25908e289468cb208c8e2cbaf62974fb4b",
+      "size": 12136,
+      "assetType": "audio",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/audio/sfx/crate_break.ogg": {
+      "path": "/manus-storage/game/sha256/e6c59604084f083efbbc8d630bbb7f1d95541c94370878be7eea1a6c49e22881.ogg",
+      "sha256": "sha256:e6c59604084f083efbbc8d630bbb7f1d95541c94370878be7eea1a6c49e22881",
+      "size": 13862,
+      "assetType": "audio",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/audio/sfx/go.ogg": {
+      "path": "/manus-storage/game/sha256/860aab2e86d9fce4730073d9fa99102e6963b2919f28389ac7be2ff8a2e16ca7.ogg",
+      "sha256": "sha256:860aab2e86d9fce4730073d9fa99102e6963b2919f28389ac7be2ff8a2e16ca7",
+      "size": 14934,
+      "assetType": "audio",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/audio/sfx/grab.ogg": {
+      "path": "/manus-storage/game/sha256/366b156e8490a614a009bc05fad9c3bb750288a1e3b4b443c4dfe31d3d020674.ogg",
+      "sha256": "sha256:366b156e8490a614a009bc05fad9c3bb750288a1e3b4b443c4dfe31d3d020674",
+      "size": 7076,
+      "assetType": "audio",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/audio/sfx/guard_break.ogg": {
+      "path": "/manus-storage/game/sha256/3c7597ca7e4b369d865f5dd11c66e5aae56c88783e3174751e066f5493c6ae8a.ogg",
+      "sha256": "sha256:3c7597ca7e4b369d865f5dd11c66e5aae56c88783e3174751e066f5493c6ae8a",
+      "size": 6245,
+      "assetType": "audio",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/audio/sfx/heal.ogg": {
+      "path": "/manus-storage/game/sha256/16ba3434df91a1d31049867a51af7c15cb632a3cdddfc4abb6aa9c82cad4e5a2.ogg",
+      "sha256": "sha256:16ba3434df91a1d31049867a51af7c15cb632a3cdddfc4abb6aa9c82cad4e5a2",
+      "size": 11871,
+      "assetType": "audio",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/audio/sfx/hit_heavy.ogg": {
+      "path": "/manus-storage/game/sha256/0da89b2b0afa2504454d0b6687e90acc5dedf2075ff254a86f80fa3efdeef3c7.ogg",
+      "sha256": "sha256:0da89b2b0afa2504454d0b6687e90acc5dedf2075ff254a86f80fa3efdeef3c7",
+      "size": 9641,
+      "assetType": "audio",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/audio/sfx/hit_light.ogg": {
+      "path": "/manus-storage/game/sha256/7f50240ee4e706ed8ea1f9112cb7ecfcfbeab552cce2f478990e9bae22ec575b.ogg",
+      "sha256": "sha256:7f50240ee4e706ed8ea1f9112cb7ecfcfbeab552cce2f478990e9bae22ec575b",
+      "size": 8018,
+      "assetType": "audio",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/audio/sfx/jump.ogg": {
+      "path": "/manus-storage/game/sha256/df2d3ad00e9a2f5d99b48b5b38b59222cd234e4e41eeb74edda8670d56f37c59.ogg",
+      "sha256": "sha256:df2d3ad00e9a2f5d99b48b5b38b59222cd234e4e41eeb74edda8670d56f37c59",
+      "size": 5375,
+      "assetType": "audio",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/audio/sfx/knife_throw.ogg": {
+      "path": "/manus-storage/game/sha256/304cb72c7f7a3fcfd1820376e0af72558c1d299ce1fc20c92c4239623e41615d.ogg",
+      "sha256": "sha256:304cb72c7f7a3fcfd1820376e0af72558c1d299ce1fc20c92c4239623e41615d",
+      "size": 9529,
+      "assetType": "audio",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/audio/sfx/ko.ogg": {
+      "path": "/manus-storage/game/sha256/a23abb6721739f6b4e02a379a28c50f3cda1b184ad91867bfb825fea4762e505.ogg",
+      "sha256": "sha256:a23abb6721739f6b4e02a379a28c50f3cda1b184ad91867bfb825fea4762e505",
+      "size": 6034,
+      "assetType": "audio",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/audio/sfx/land.ogg": {
+      "path": "/manus-storage/game/sha256/1979f32695baacd6d5068959187d2caa1f314a1935276226ffecd053f138350b.ogg",
+      "sha256": "sha256:1979f32695baacd6d5068959187d2caa1f314a1935276226ffecd053f138350b",
+      "size": 5476,
+      "assetType": "audio",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/audio/sfx/pickup.ogg": {
+      "path": "/manus-storage/game/sha256/c337e1569c46685aab083753f952371185e39db8f1eee8d9e77c7c3e11f43acc.ogg",
+      "sha256": "sha256:c337e1569c46685aab083753f952371185e39db8f1eee8d9e77c7c3e11f43acc",
+      "size": 8396,
+      "assetType": "audio",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/audio/sfx/roll.ogg": {
+      "path": "/manus-storage/game/sha256/9f0649c00e2aca63c3cda7da01aa156e9cc1d3926df8d693b87b465a1b414867.ogg",
+      "sha256": "sha256:9f0649c00e2aca63c3cda7da01aa156e9cc1d3926df8d693b87b465a1b414867",
+      "size": 9690,
+      "assetType": "audio",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/audio/sfx/sign_hit.ogg": {
+      "path": "/manus-storage/game/sha256/1cfff4083c3c39539fa0be0daac7f63398cf3d259ff5c0f323ac748d95720fdb.ogg",
+      "sha256": "sha256:1cfff4083c3c39539fa0be0daac7f63398cf3d259ff5c0f323ac748d95720fdb",
+      "size": 9336,
+      "assetType": "audio",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/audio/sfx/ui_back.ogg": {
+      "path": "/manus-storage/game/sha256/f7383006b844a8f1afa76538de80a07175d52c7e7d2ee22ce73890aba8ac3f4e.ogg",
+      "sha256": "sha256:f7383006b844a8f1afa76538de80a07175d52c7e7d2ee22ce73890aba8ac3f4e",
+      "size": 7794,
+      "assetType": "audio",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/audio/sfx/ui_confirm.ogg": {
+      "path": "/manus-storage/game/sha256/9c18afac0a0c8228033f4065c44592be08ce3557935e49d86bc1709ff7ee9144.ogg",
+      "sha256": "sha256:9c18afac0a0c8228033f4065c44592be08ce3557935e49d86bc1709ff7ee9144",
+      "size": 10430,
+      "assetType": "audio",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/audio/sfx/ui_move.ogg": {
+      "path": "/manus-storage/game/sha256/124e251cbb28e7a0d7f90c1dafe4c0a87817945e1bdf09a5e44b519256cd8831.ogg",
+      "sha256": "sha256:124e251cbb28e7a0d7f90c1dafe4c0a87817945e1bdf09a5e44b519256cd8831",
+      "size": 8258,
+      "assetType": "audio",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/audio/sfx/whoosh_heavy.ogg": {
+      "path": "/manus-storage/game/sha256/256884c35b31be81d048e845a4eddfd680ae31f29c1b72c32531c3764c2a4a7c.ogg",
+      "sha256": "sha256:256884c35b31be81d048e845a4eddfd680ae31f29c1b72c32531c3764c2a4a7c",
+      "size": 9323,
+      "assetType": "audio",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/audio/sfx/whoosh_light.ogg": {
+      "path": "/manus-storage/game/sha256/a6678f6b3ee009c71d39fa3ecccc11257e65627d3c9fd655b722983a08419b08.ogg",
+      "sha256": "sha256:a6678f6b3ee009c71d39fa3ecccc11257e65627d3c9fd655b722983a08419b08",
+      "size": 7724,
+      "assetType": "audio",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/bg/garage_a.png": {
+      "path": "/manus-storage/game/sha256/8c36dd6abaaaf1870077c2b9dcd90a1afa4a7893597a77e0192bc4332f3f9ad4.png",
+      "sha256": "sha256:8c36dd6abaaaf1870077c2b9dcd90a1afa4a7893597a77e0192bc4332f3f9ad4",
+      "size": 241307,
+      "assetType": "image",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/bg/garage_b.png": {
+      "path": "/manus-storage/game/sha256/31e1f0ea8d89e2201f609cf75175c6689f3570a96da1499a5de2a171ecdd09a4.png",
+      "sha256": "sha256:31e1f0ea8d89e2201f609cf75175c6689f3570a96da1499a5de2a171ecdd09a4",
+      "size": 254538,
+      "assetType": "image",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/bg/garage_c.png": {
+      "path": "/manus-storage/game/sha256/4b781687fa3604166e85e0025f2c53564cb8bcc5caf734a56188c803987ade5f.png",
+      "sha256": "sha256:4b781687fa3604166e85e0025f2c53564cb8bcc5caf734a56188c803987ade5f",
+      "size": 233200,
+      "assetType": "image",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/bg/rooftop.png": {
+      "path": "/manus-storage/game/sha256/4434343aa6c8176909ad6e5aa212c2f18a76fd2abc1fed36fc7bc294757d52b2.png",
+      "sha256": "sha256:4434343aa6c8176909ad6e5aa212c2f18a76fd2abc1fed36fc7bc294757d52b2",
+      "size": 350833,
+      "assetType": "image",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/bg/street_a.png": {
+      "path": "/manus-storage/game/sha256/40fc312050449085db6b7e8e124d78cca989cc214c25b52b104ba2feb5e90a19.png",
+      "sha256": "sha256:40fc312050449085db6b7e8e124d78cca989cc214c25b52b104ba2feb5e90a19",
+      "size": 291378,
+      "assetType": "image",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/bg/street_b.png": {
+      "path": "/manus-storage/game/sha256/c93eac5b4d989bb34a68b63281f0f927a094e87b9c92be85503860a6696e21c0.png",
+      "sha256": "sha256:c93eac5b4d989bb34a68b63281f0f927a094e87b9c92be85503860a6696e21c0",
+      "size": 296238,
+      "assetType": "image",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/bg/street_c.png": {
+      "path": "/manus-storage/game/sha256/1e665d2556d8b3d6d73c2e25680378c543a25923b517367cb827e252c837ded7.png",
+      "sha256": "sha256:1e665d2556d8b3d6d73c2e25680378c543a25923b517367cb827e252c837ded7",
+      "size": 299665,
+      "assetType": "image",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/sprites/boss.png": {
+      "path": "/manus-storage/game/sha256/96f67bcc210b6881196f0aec8b4fd126c3e9a842bb4b9144027f0223caf9705d.png",
+      "sha256": "sha256:96f67bcc210b6881196f0aec8b4fd126c3e9a842bb4b9144027f0223caf9705d",
+      "size": 359124,
+      "assetType": "image",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/sprites/fx_block.png": {
+      "path": "/manus-storage/game/sha256/c11d1c8d54704c5205a12c4a57fbbb00d8a6480993aef6f3dabc5d8e75c603e6.png",
+      "sha256": "sha256:c11d1c8d54704c5205a12c4a57fbbb00d8a6480993aef6f3dabc5d8e75c603e6",
+      "size": 921,
+      "assetType": "image",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/sprites/fx_burst.png": {
+      "path": "/manus-storage/game/sha256/7d49cca8d72babf01e901fcfca564fa58829c47bae18e44084dc72f7fcf0b110.png",
+      "sha256": "sha256:7d49cca8d72babf01e901fcfca564fa58829c47bae18e44084dc72f7fcf0b110",
+      "size": 4904,
+      "assetType": "image",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/sprites/fx_dust.png": {
+      "path": "/manus-storage/game/sha256/1514cc706e4d48f873d70c735b338307d0df7feef26e770ca602d8b03ab64325.png",
+      "sha256": "sha256:1514cc706e4d48f873d70c735b338307d0df7feef26e770ca602d8b03ab64325",
+      "size": 1028,
+      "assetType": "image",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/sprites/fx_orb.png": {
+      "path": "/manus-storage/game/sha256/e9ed7eccf1127963ad398693ca162832dc2a32a0b1bcf1cbabab0f83b8349ccd.png",
+      "sha256": "sha256:e9ed7eccf1127963ad398693ca162832dc2a32a0b1bcf1cbabab0f83b8349ccd",
+      "size": 684,
+      "assetType": "image",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/sprites/fx_shockwave.png": {
+      "path": "/manus-storage/game/sha256/77f2225f289c90f080f2643cc7787ee8689c50c7af2c985ef028f77c3941616c.png",
+      "sha256": "sha256:77f2225f289c90f080f2643cc7787ee8689c50c7af2c985ef028f77c3941616c",
+      "size": 2884,
+      "assetType": "image",
+      "groupId": "game",
+      "used": true
+    },
+    "assets/game/sprites/fx_slash.png": {
+      "path": "/manus-storage/game/sha256/c79ae23833b4260bb3fca2575e6a76df288ecfb7337d785a4bd0e098a0d10eff.png",
+      "sha256": "sha256:c79ae23833b4260bb3fca2575e6a76df288ecfb7337d785a4bd0e098a0d10eff",
+      "size": 1220,
+      "assetType": "image",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/sprites/fx_spark.png": {
+      "path": "/manus-storage/game/sha256/c215af20ec9b84cff6a8cc27e1bd447ddb36b127078bafa29dc682a0c2482f1a.png",
+      "sha256": "sha256:c215af20ec9b84cff6a8cc27e1bd447ddb36b127078bafa29dc682a0c2482f1a",
+      "size": 1031,
+      "assetType": "image",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/sprites/fx_stars.png": {
+      "path": "/manus-storage/game/sha256/06df85fb7f574acd655a4aacba60d7190152adb19bbe3f239eb891f649dddd33.png",
+      "sha256": "sha256:06df85fb7f574acd655a4aacba60d7190152adb19bbe3f239eb891f649dddd33",
+      "size": 805,
+      "assetType": "image",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/sprites/grunt.png": {
+      "path": "/manus-storage/game/sha256/d0ced2d98a3a2e8fde80ca80dbfd5f190e2695efc22dfc08d5e4ff864fa12bce.png",
+      "sha256": "sha256:d0ced2d98a3a2e8fde80ca80dbfd5f190e2695efc22dfc08d5e4ff864fa12bce",
+      "size": 78250,
+      "assetType": "image",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/sprites/knife.png": {
+      "path": "/manus-storage/game/sha256/c5aadb38c4fa5f9d19483219702be67db82f2dba86fa955e285d2d9e8b8dce1a.png",
+      "sha256": "sha256:c5aadb38c4fa5f9d19483219702be67db82f2dba86fa955e285d2d9e8b8dce1a",
+      "size": 82596,
+      "assetType": "image",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/sprites/nova.png": {
+      "path": "/manus-storage/game/sha256/3f56cb92d094875bc0de7879a7964121f85fcd97b61189b05bcc60fc6e31a0a8.png",
+      "sha256": "sha256:3f56cb92d094875bc0de7879a7964121f85fcd97b61189b05bcc60fc6e31a0a8",
+      "size": 234304,
+      "assetType": "image",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/sprites/props_can.png": {
+      "path": "/manus-storage/game/sha256/a32abf702e8d068d3a7208e36064f00cf166275c70b96a399ac8add90bd56ed5.png",
+      "sha256": "sha256:a32abf702e8d068d3a7208e36064f00cf166275c70b96a399ac8add90bd56ed5",
+      "size": 433,
+      "assetType": "image",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/sprites/props_crate.png": {
+      "path": "/manus-storage/game/sha256/129d5948c2131b423b7c38da2f64e0dd6498e2a1f889cd40d9b3d5d7c47ab782.png",
+      "sha256": "sha256:129d5948c2131b423b7c38da2f64e0dd6498e2a1f889cd40d9b3d5d7c47ab782",
+      "size": 1631,
+      "assetType": "image",
+      "groupId": "game",
+      "used": true
+    },
+    "assets/game/sprites/props_crate_broken.png": {
+      "path": "/manus-storage/game/sha256/62feb9fb966745bec2731f94648db6e5df377eec75564cc5c711087bdee63268.png",
+      "sha256": "sha256:62feb9fb966745bec2731f94648db6e5df377eec75564cc5c711087bdee63268",
+      "size": 1816,
+      "assetType": "image",
+      "groupId": "game",
+      "used": true
+    },
+    "assets/game/sprites/props_knife.png": {
+      "path": "/manus-storage/game/sha256/5d5721e96d9c2e3ac23d235f58bbce175dc592a391390c73abc337721243b5cc.png",
+      "sha256": "sha256:5d5721e96d9c2e3ac23d235f58bbce175dc592a391390c73abc337721243b5cc",
+      "size": 287,
+      "assetType": "image",
+      "groupId": "game",
+      "used": true
+    },
+    "assets/game/sprites/props_noodle.png": {
+      "path": "/manus-storage/game/sha256/4cf89af014ec363c631e931642fad34c320eae01adac4be6ab335efe2383768a.png",
+      "sha256": "sha256:4cf89af014ec363c631e931642fad34c320eae01adac4be6ab335efe2383768a",
+      "size": 578,
+      "assetType": "image",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/sprites/props_sign.png": {
+      "path": "/manus-storage/game/sha256/4e2dec9daa9569b08e78c41c2be3b3a5e5fea37dedbdc2772f75c6c249f80698.png",
+      "sha256": "sha256:4e2dec9daa9569b08e78c41c2be3b3a5e5fea37dedbdc2772f75c6c249f80698",
+      "size": 1536,
+      "assetType": "image",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/sprites/props_tires.png": {
+      "path": "/manus-storage/game/sha256/9e4eac07fc182c481f396cd83f562fcb428f97d8a341ec51a806aacbfbad0cb5.png",
+      "sha256": "sha256:9e4eac07fc182c481f396cd83f562fcb428f97d8a341ec51a806aacbfbad0cb5",
+      "size": 1951,
+      "assetType": "image",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/sprites/props_trashcan.png": {
+      "path": "/manus-storage/game/sha256/60b19bf0ab8f5b5c3a3afe8be4ebc6e2f84bde56f74a4ad1e1069ba023b043be.png",
+      "sha256": "sha256:60b19bf0ab8f5b5c3a3afe8be4ebc6e2f84bde56f74a4ad1e1069ba023b043be",
+      "size": 1680,
+      "assetType": "image",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/sprites/shield.png": {
+      "path": "/manus-storage/game/sha256/21b09380a64417d204558f1d243aa5bcce3c4a8883a35fd1d625242647c1287a.png",
+      "sha256": "sha256:21b09380a64417d204558f1d243aa5bcce3c4a8883a35fd1d625242647c1287a",
+      "size": 123581,
+      "assetType": "image",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/ui/cover.jpg": {
+      "path": "/manus-storage/game/sha256/daa8a3f481b5a2a5ba04a609e5b2cb9979710c6d2a5caf6fe534a4a88dcfb4dd.jpg",
+      "sha256": "sha256:daa8a3f481b5a2a5ba04a609e5b2cb9979710c6d2a5caf6fe534a4a88dcfb4dd",
+      "size": 303846,
+      "assetType": "image",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/game/ui/keyart.png": {
+      "path": "/manus-storage/game/sha256/785ffef593233e170e733b2cab7a0cf08b9a96572b40f65bc2d459c48af7ccfa.png",
+      "sha256": "sha256:785ffef593233e170e733b2cab7a0cf08b9a96572b40f65bc2d459c48af7ccfa",
+      "size": 294149,
+      "assetType": "image",
+      "groupId": "game",
+      "used": true
+    },
+    "assets/game/ui/loading-background.webp": {
+      "path": "/manus-storage/game/sha256/fa609f309a58ab146dc4a43f1bc86b19a7d734be13d8d757eeced740d7d101fe.webp",
+      "sha256": "sha256:fa609f309a58ab146dc4a43f1bc86b19a7d734be13d8d757eeced740d7d101fe",
+      "size": 121880,
+      "assetType": "image",
+      "groupId": "game",
+      "used": false
+    },
+    "assets/share/favicon.png": {
+      "path": "/manus-storage/game/sha256/bfada786b573e6c363dcedabce594a1b5d74279c67bdc350d3036c7c1e52bbd0.png",
+      "sha256": "sha256:bfada786b573e6c363dcedabce594a1b5d74279c67bdc350d3036c7c1e52bbd0",
+      "size": 33326,
+      "assetType": "image",
+      "groupId": "share",
+      "used": true
+    },
+    "assets/share/og.png": {
+      "path": "/manus-storage/game/sha256/81726ca8d0d2f9ea8a27cd615774781104fd7b1adc85336b102d7e03d7c5192d.png",
+      "sha256": "sha256:81726ca8d0d2f9ea8a27cd615774781104fd7b1adc85336b102d7e03d7c5192d",
+      "size": 1288945,
+      "assetType": "image",
+      "groupId": "share",
+      "used": true
+    },
+    "assets/template/fonts/Barlow-Bold.subset.woff2": {
+      "path": "https://d1oupeiobkpcny.cloudfront.net/assets/dashboard/materials/2026/09/25/game-template/game-scroller/2026.09.25-typography-v1/ed38a479e536218c903c742d3c759e02139d8575cfc5e706b069a0eba48adc07/assets/template/fonts/Barlow-Bold.subset.woff2",
+      "sha256": "sha256:ed38a479e536218c903c742d3c759e02139d8575cfc5e706b069a0eba48adc07",
+      "size": 28832,
+      "assetType": "font",
+      "groupId": "template",
+      "used": true
+    },
+    "assets/template/fonts/Barlow-Medium.subset.woff2": {
+      "path": "https://d1oupeiobkpcny.cloudfront.net/assets/dashboard/materials/2026/09/25/game-template/game-scroller/2026.09.25-typography-v1/2d9fbac9ff5d485132dccb46954d78d0db44709305f57087803850e944ba48f0/assets/template/fonts/Barlow-Medium.subset.woff2",
+      "sha256": "sha256:2d9fbac9ff5d485132dccb46954d78d0db44709305f57087803850e944ba48f0",
+      "size": 27860,
+      "assetType": "font",
+      "groupId": "template",
+      "used": true
+    },
+    "assets/template/fonts/Barlow-Regular.subset.woff2": {
+      "path": "https://d1oupeiobkpcny.cloudfront.net/assets/dashboard/materials/2026/09/25/game-template/game-scroller/2026.09.25-typography-v1/e3d52957c396c277580b650cb43d70c987320517dba3e15ad0ebbbe9acd62988/assets/template/fonts/Barlow-Regular.subset.woff2",
+      "sha256": "sha256:e3d52957c396c277580b650cb43d70c987320517dba3e15ad0ebbbe9acd62988",
+      "size": 27948,
+      "assetType": "font",
+      "groupId": "template",
+      "used": true
+    },
+    "assets/template/fonts/NotoSansSC-VF.subset.woff2": {
+      "path": "https://d1oupeiobkpcny.cloudfront.net/assets/dashboard/materials/2026/09/25/game-template/game-generic/2026.09.25-typography-v1/38f4c5f927f746b3dfa4c3a5d7edf0b7a3e828e27438418fa54f9e1565289412/assets/template/fonts/NotoSansSC-VF.subset.woff2",
+      "sha256": "sha256:38f4c5f927f746b3dfa4c3a5d7edf0b7a3e828e27438418fa54f9e1565289412",
+      "size": 1869368,
+      "assetType": "font",
+      "groupId": "template",
+      "used": true
+    },
+    "assets/template/fonts/display/ChakraPetch-Bold.subset.woff2": {
+      "path": "https://d1oupeiobkpcny.cloudfront.net/assets/dashboard/materials/2026/09/25/game-template/game-scroller/2026.09.25-typography-v1/2d18d50a816bbfad0a7d8614d46cec065076b05124241e75d16e84ac754c7237/assets/template/fonts/display/ChakraPetch-Bold.subset.woff2",
+      "sha256": "sha256:2d18d50a816bbfad0a7d8614d46cec065076b05124241e75d16e84ac754c7237",
+      "size": 11936,
+      "assetType": "font",
+      "groupId": "template",
+      "used": true
+    },
+    "assets/template/fonts/display/ZCOOLQingKeHuangYou-Regular.subset.woff2": {
+      "path": "https://d1oupeiobkpcny.cloudfront.net/assets/dashboard/materials/2026/09/25/game-template/game-scroller/2026.09.25-typography-v1/7358992690863400c1097f04d705a806e180f333c0b625d9f377a6567cc003e4/assets/template/fonts/display/ZCOOLQingKeHuangYou-Regular.subset.woff2",
+      "sha256": "sha256:7358992690863400c1097f04d705a806e180f333c0b625d9f377a6567cc003e4",
+      "size": 1620420,
+      "assetType": "font",
+      "groupId": "template",
+      "used": true
+    }
+  }
+}

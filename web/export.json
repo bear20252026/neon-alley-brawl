@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "assets": {
+    "loading-background.webp": "assets/game/ui/loading-background.webp"
+  },
+  "shell": {
+    "builder": "web/build-shell.mjs",
+    "output": "web/shell.html"
+  }
+}

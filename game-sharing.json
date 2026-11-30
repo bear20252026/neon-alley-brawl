@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 2,
+  "title": "霓虹街头 Neon Alley Brawl",
+  "description": "A pixel-art beat 'em up: chain punches, roll through knives, smash guards and throw thugs across two neon stages to reach Baron Vex. 霓虹像素清版格斗，连段、翻滚、抓投，一路打到帮派老大面前。",
+  "defaultCaptions": {
+    "x": "Just ran Neon Alley Brawl: combo chains, guard breaks and a rooftop boss. Can you beat my rank?",
+    "facebook": "Neon Alley Brawl: a pocket-sized pixel beat 'em up. Two neon stages, one brutal boss, and a combo meter that judges you.",
+    "reddit": "Neon Alley Brawl, a small pixel-art beat 'em up with hitstop, combo ratings and a phase-two boss. Plays in the browser with keyboard, gamepad or touch.",
+    "discord": "Neon Alley Brawl: punch your way through the neon alley. Post your rank!"
+  },
+  "assets": {
+    "og": "assets/share/og.png",
+    "favicon": "assets/share/favicon.png"
+  }
+}
